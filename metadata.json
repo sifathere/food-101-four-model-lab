@@ -1,0 +1,6 @@
+{
+  "name": "Food-101 Four-Model Lab",
+  "description": "Compare four progressively sophisticated Food-101 image classifiers side by side, inspect benchmark curves and Grad-CAM attention, and run the complete PyTorch + FastAPI pipeline.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

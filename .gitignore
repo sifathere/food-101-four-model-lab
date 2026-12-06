@@ -1,0 +1,20 @@
+node_modules/
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# Python / ML
+food-101/
+data/
+dataset/
+*.pth
+*.pt
+*.h5
+*.keras
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
